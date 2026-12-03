@@ -7,7 +7,9 @@ Map,/map.html
 Timeline,/timeline.html
 Data,/data.html
 Exhibits,
-About,/about.html
+About,,
+About this project,/about.html,About
+Metadata Application Profile,/assets/pdf/map_test.pdf,About
 "Rollings Stones, Cardiff, 2018",/stones2018.html,Exhibits
 The Stones,/stones.html,
 The Dead,/dead.html,
