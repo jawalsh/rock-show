@@ -20,11 +20,7 @@ source-code: https://github.com/jawalsh/rock-show
 # SITE SETTINGS
 #
 # title of site appears in banner
-<<<<<<< HEAD
-title: "New Rock Show!"
-=======
 title: "Rock Show 2026!"
->>>>>>> d76dde08306ba77cf5131773f49e5da7f9deca04
 # tagline, a short phrase that will appear throughout the site in the top banner
 tagline: A collection of musical adventures (updated 7 November 2025)
 # description appears in meta tags and other locations
