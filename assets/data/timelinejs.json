@@ -8,7 +8,7 @@
 {% assign items = site.data[site.metadata] | where_exp: 'item','item.creator contains "Grateful Dead"' %}
 {% endcomment %}
 
-{% assign items = site.data[site.metadata] | where_exp: "item", "item.date != nil and item.date != empty" %}
+{% assign items = site.data[site.metadata] | where_exp: 'item','item.creator contains "Grateful Dead"' %}
 {
     "title": {
         "media": {
