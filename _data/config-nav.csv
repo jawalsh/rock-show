@@ -1,4 +1,5 @@
 display_name,stub,dropdown_parent
+<<<<<<< HEAD
 Home,/
 Browse,/browse.html
 Subjects,/subjects.html
@@ -13,3 +14,15 @@ Metadata Application Profile,/assets/pdf/map_test.pdf,About
 "Rollings Stones, Cardiff, 2018",/stones2018.html,Exhibits
 The Stones,/stones.html,
 The Dead,/dead.html,
+=======
+Home,/,
+Browse,/browse.html,
+Subjects,/subjects.html,
+Locations,/locations.html,
+Map,/map.html,
+Timeline,/timeline.html,
+Data,/data.html,
+About,,
+About this project,/about.html,About
+Collection Context,/collection-context.html,About
+>>>>>>> d76dde08306ba77cf5131773f49e5da7f9deca04
