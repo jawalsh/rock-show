@@ -4,7 +4,11 @@
 # Curate the timeline by adding a "where" expression to the assign on the first line.
 # For details, see https://collectionbuilder.github.io/cb-docs/docs/advanced/timelinejs/  
 ---
+{% comment %}
 {% assign items = site.data[site.metadata] | where_exp: 'item','item.creator contains "Grateful Dead"' %}
+{% endcomment %}
+
+{% assign items = site.data[site.metadata] %}
 {
     "title": {
         "media": {
